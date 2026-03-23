@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>刘俊 | 个人主页</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .card-hover { transition: all 0.3s ease; }
+    .card-hover:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+    .progress-bar { height: 8px; border-radius: 4px; background: #e2e8f0; }
+    .progress-fill { height: 100%; border-radius: 4px; background: linear-gradient(90deg, #3b82f6, #8b5cf6); }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+<!-- 导航栏 -->
+<header class="sticky top-0 bg-white shadow-sm z-50">
+  <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+    <h1 class="text-xl font-bold text-blue-600">刘俊</h1>
+    <span class="text-sm bg-blue-100 text-blue-800 px-3 py-1 rounded-full">计算机学院 | 软件工程 | 2024级</span>
+  </div>
+</header>
+
+<!-- 个人信息区 -->
+<section class="container mx-auto px-4 py-10">
+  <div class="flex flex-col md:flex-row items-center gap-8">
+    < img src="https://picsum.photos/200/200" alt="头像" class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-md"/>
+    <div>
+      <h2 class="text-2xl font-bold mb-2">刘俊</h2>
+      <p class="text-gray-600 mb-4">计算机学院 软件工程专业 | 2024级 | 本科</p >
+      <p class="text-gray-600">预计2028年毕业</p >
+    </div>
+  </div>
+</section>
+
+<!-- 专业技能 -->
+<section class="container mx-auto px-4 py-8 bg-white rounded-xl shadow-sm mb-8">
+  <h3 class="text-xl font-bold mb-6 text-blue-600">专业技能</h3>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+    <div>
+      <p class="mb-1 font-medium">Python</p >
+      <div class="progress-bar"><div class="progress-fill" style="width: 70%"></div></div>
+    </div>
+    <div>
+      <p class="mb-1 font-medium">C语言</p >
+      <div class="progress-bar"><div class="progress-fill" style="width: 65%"></div></div>
+    </div>
+    <div>
+      <p class="mb-1 font-medium">HTML/CSS</p >
+      <div class="progress-bar"><div class="progress-fill" style="width: 60%"></div></div>
+    </div>
+    <div>
+      <p class="mb-1 font-medium">SQL</p >
+      <div class="progress-bar"><div class="progress-fill" style="width: 50%"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 实践经历 -->
+<section class="container mx-auto px-4 py-8 mb-8">
+  <h3 class="text-xl font-bold mb-6 text-blue-600">实践经历</h3>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+    <div class="bg-white p-5 rounded-xl shadow-sm card-hover">
+      <h4 class="font-bold mb-2">班级干事</h4>
+      <p class="text-gray-600 text-sm mb-2">2024-至今</p >
+      <p class="text-gray-700">协助班级事务管理、学习资料整理与活动组织</p >
+    </div>
+    <div class="bg-white p-5 rounded-xl shadow-sm card-hover">
+      <h4 class="font-bold mb-2">计算机学院志愿者</h4>
+      <p class="text-gray-600 text-sm mb-2">2024-至今</p >
+      <p class="text-gray-700">参与学院迎新、学术活动、技术分享等志愿工作</p >
+    </div>
+  </div>
+</section>
+
+<!-- 项目与竞赛 -->
+<section class="container mx-auto px-4 py-8 bg-white rounded-xl shadow-sm mb-8">
+  <h3 class="text-xl font-bold mb-6 text-blue-600">项目与竞赛</h3>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+    <div class="p-5 border border-gray-200 rounded-xl card-hover">
+      <h4 class="font-bold mb-2">个人简易网页</h4>
+      <p class="text-gray-600 text-sm mb-2">HTML+CSS+Tailwind</p >
+      <p class="text-gray-700">完成响应式个人主页开发，支持手机/电脑访问</p >
+    </div>
+    <div class="p-5 border border-gray-200 rounded-xl card-hover">
+      <h4 class="font-bold mb-2">学科基础学习</h4>
+      <p class="text-gray-600 text-sm mb-2">2024-2025</p >
+      <p class="text-gray-700">数据结构、计算机基础、程序设计课程学习</p >
+    </div>
+  </div>
+</section>
+
+<!-- 联系方式 -->
+<section class="container mx-auto px-4 py-8 mb-10">
+  <h3 class="text-xl font-bold mb-6 text-blue-600">联系我</h3>
+  <div class="bg-white p-6 rounded-xl shadow-sm">
+    <p class="mb-2"><strong>邮箱：</strong><a href=" " class="text-blue-600">liujun@xx.edu.cn</a ></p >
+    <p class="mb-2"><strong>GitHub：</strong><a href="https://github.com/liujun" target="_blank" class="text-blue-600">https://github.com/liujun</a ></p >
+    <p class="mb-4"><strong>个人理念：</strong>保持热爱，持续学习，稳步成长</p >
+    <p><strong>兴趣爱好：</strong>编程、阅读、运动、数码科技</p >
+  </div>
+</section>
+
+<!-- 底部 -->
+<footer class="bg-gray-800 text-white py-6">
+  <div class="container mx-auto px-4 text-center">
+    <p>© 2026 刘俊 | 个人主页</p >
+    <p class="text-sm text-gray-400 mt-1">计算机学院 软件工程 2024级</p >
+  </div>
+</footer>
+
+</body>
+</html>
